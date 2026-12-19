@@ -1,0 +1,16 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_419_3088)">
+<path d="M18 9H15V19H20C21.1046 19 22 18.1046 22 17V13C22 10.7909 20.2091 9 18 9Z" fill="#FFC800" stroke-width="2" stroke="#FFC800"/>
+<path d="M13 3H2V17C2 18.1046 2.89543 19 4 19H13V3Z" fill="#FF9600"/>
+<path d="M2 3V2C1.44772 2 1 2.44772 1 3H2ZM13 3H14C14 2.44772 13.5523 2 13 2V3ZM13 19V20H14V19H13ZM2 3V4H13V3V2H2V3ZM13 3H12V19H13H14V3H13ZM2 17H3V3H2H1V17H2ZM13 19V18H4V19V20H13V19ZM2 17H1C1 18.6569 2.34315 20 4 20V19V18C3.44772 18 3 17.5523 3 17H2Z" fill="#FF9600"/>
+<circle cx="6" cy="19" r="2" fill="#CD7900" stroke-width="2" stroke="#CD7900"/>
+<circle cx="18" cy="19" r="2" fill="#CD7900" stroke-width="2" stroke="#CD7900"/>
+<path d="M2 7H1V9H2V8V7ZM5 9C5.55228 9 6 8.55228 6 8C6 7.44772 5.55228 7 5 7V8V9ZM2 8V9H5V8V7H2V8Z" fill="#FFF5D3"/>
+<path d="M2 11H1V13H2V12V11ZM7 13C7.55228 13 8 12.5523 8 12C8 11.4477 7.55228 11 7 11V12V13ZM2 12V13H7V12V11H2V12Z" fill="#FBE56D"/>
+</g>
+<defs>
+<clipPath id="clip0_419_3088">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
